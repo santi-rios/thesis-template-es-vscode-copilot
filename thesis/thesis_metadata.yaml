@@ -1,0 +1,15 @@
+title: "Título de la tesis"
+author:
+  - name: "Nombre Apellido"
+    affiliation: "Universidad / Departamento"
+degree: "Licenciatura/Máster/Doctorado en ..."
+university: "Nombre de la Universidad"
+department: "Departamento/Facultad"
+advisors:
+  - "Director/a 1"
+  - "Director/a 2"
+keywords:
+  - "palabra clave 1"
+  - "palabra clave 2"
+date: "2025-09-02"
+language: "es-ES"

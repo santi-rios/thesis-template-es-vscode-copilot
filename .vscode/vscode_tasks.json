@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build thesis (PDF)",
+      "type": "shell",
+      "command": "pandoc",
+      "args": [
+        "--defaults=thesis/pandoc.yaml",
+        "-o",
+        "thesis/build/thesis.pdf"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Build thesis (DOCX)",
+      "type": "shell",
+      "command": "pandoc",
+      "args": [
+        "--defaults=thesis/pandoc.yaml",
+        "-t",
+        "docx",
+        "-o",
+        "thesis/build/thesis.docx"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "editor.wordWrap": "on",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.rulers": [100],
+  "editor.renderWhitespace": "boundary",
+  "markdownlint.config": {
+    "line-length": false,
+    "no-inline-html": false
+  },
+  "spellright.language": [
+    "es"
+  ],
+  "spellright.documentTypes": [
+    "markdown",
+    "plaintext"
+  ],
+  "cSpell.language": "es, en",
+  "cSpell.enableFiletypes": ["markdown", "plaintext", "bibtex"],
+  "[bibtex]": {
+    "editor.defaultFormatter": "James-Yu.latex-workshop"
+  },
+  "files.associations": {
+    "*.bib": "bibtex",
+    "*.yaml": "yaml"
+  },
+  "latex-workshop.view.pdf.viewer": "tab"
+}

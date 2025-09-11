@@ -1,0 +1,29 @@
+name: Build thesis (Pandoc)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "thesis/**"
+      - "references/**"
+      - ".github/workflows/build-thesis.yml"
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install pandoc and TeX
+        uses: r-lib/actions/setup-pandoc@v2
+      - name: Install TeXLive (minimal)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-xetex
+      - name: Build PDF
+        run: |
+          mkdir -p thesis/build
+          pandoc --defaults=thesis/pandoc.yaml -o thesis/build/thesis.pdf
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: thesis-pdf
+          path: thesis/build/thesis.pdf

@@ -1,0 +1,27 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/*.log
+.history/
+
+# Construcción/Exportación
+thesis/build/
+*.aux
+*.log
+*.out
+*.toc
+
+# Temporal
+~$*
+*.tmp
+*.swp
+
+# Datos pesados o sensibles (evalúa antes de subir)
+data/raw/
+data/processed/
+papers/_pdfs/
+figures/*.png
+figures/*.jpg
+figures/*.pdf

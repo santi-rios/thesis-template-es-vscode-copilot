@@ -1,0 +1,20 @@
+# Configuración por defecto de Pandoc (puedes modificarla según tus requisitos institucionales)
+from: gfm
+resource-path:
+  - .
+  - thesis
+  - figures
+  - papers
+input-files:
+  - thesis/main.md
+metadata-files:
+  - thesis/metadata.yaml
+bibliography:
+  - references/references.bib
+csl: thesis/csl/apa.csl # coloca aquí tu estilo CSL (cámbialo si usas otro)
+standalone: true
+toc: true
+toc-depth: 3
+number-sections: true
+pdf-engine: xelatex
+output-file: thesis/build/thesis.pdf

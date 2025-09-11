@@ -1,0 +1,17 @@
+{
+  "recommendations": [
+    "github.copilot",
+    "github.copilot-chat",
+    "yzhang.markdown-all-in-one",
+    "davidanson.vscode-markdownlint",
+    "streetsidesoftware.code-spell-checker-spanish",
+    "ban.spellright",
+    "bierner.markdown-mermaid",
+    "tamasfe.even-better-toml",
+    "mathematic.vscode-pdf",
+    "james-yu.latex-workshop",
+    "jebbs.plantuml",
+    "foam.foam-vscode",
+    "brittanychiang.halcyon-vscode"
+  ]
+}

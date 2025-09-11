@@ -1,0 +1,1 @@
+Reúne aquí tus prompts personalizados y los que mejor te funcionen. Duplica y adapta los de copilot-prompts.md según tu disciplina y requisitos de tu universidad.
